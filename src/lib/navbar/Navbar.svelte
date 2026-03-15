@@ -12,10 +12,8 @@
 
   let navState = $state<NavbarState>({ hidden: true });
   setNavbarStateContext(navState);
-
-  $effect(() => {
-    setNavbarBreakpointContext(breakpoint);
-  });
+  // svelte-ignore state_referenced_locally
+  setNavbarBreakpointContext(breakpoint);
 
   // Add reference to the navbar element
   let navbarElement: HTMLElement;
